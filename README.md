@@ -1,13 +1,18 @@
-﻿# Spring Boot Gmail SMTP Mail Sender
+﻿# **Spring Boot Gmail SMTP Mail Sender**
 
  A simple web application built with Spring Boot to send emails using Gmail’s SMTP server.
 
- # setup
+ # Setup
 spring.mail.host=smtp.gmail.com
+
 spring.mail.port=587
+
 spring.mail.username=yourgmail@gmail.com
+
 spring.mail.password=your-app-password
+
 spring.mail.properties.mail.smtp.auth=true
+
 spring.mail.properties.mail.smtp.starttls.enable=true
 
 #run
