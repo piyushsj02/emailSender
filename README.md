@@ -35,6 +35,8 @@ application/json
 
 
   "to": "abc@gmail.com",
+  
   "subject": "Testing mail",
+  
   "text": "This is sample mail for testing purpose"
 }
