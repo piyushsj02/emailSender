@@ -25,6 +25,7 @@ Send a POST request to the `/email` endpoint with JSON body:
 
 
 POST http://localhost:8080/email
+
 application/json
 
 
